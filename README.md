@@ -63,13 +63,11 @@ Lo que llega a `main` se publica solo en GitHub Pages, si pasa las pruebas
 
 ### La dirección
 
-Está en **https://dvlpr.tech/tvesday-web/** desde el 31 de diciembre de 2026. La definitiva será https://tvesday.dvlpr.tech, y
-faltan dos pasos, en este orden:
+Está en **https://tvesday.dvlpr.tech** desde el 31 de diciembre de 2026. La de antes, https://dvlpr.tech/tvesday-web/, lleva a
+esta. El dominio está puesto en GitHub Pages, y de ahí lo saca `publicar.yml` para los enlaces completos.
 
-1. En el DNS de `dvlpr.tech`, un registro `CNAME` con nombre `tvesday` y destino `rsc1975.github.io`. En Cloudflare, **solo
-   DNS**, con la nube en gris: si no, GitHub no puede sacar ni renovar el certificado.
-2. En Settings → Pages, poner `tvesday.dvlpr.tech` como dominio y volver a lanzar `publicar.yml`, que saca de ahí la dirección de
-   los enlaces completos. La de ahora llevará a la nueva.
+En el DNS de `dvlpr.tech` es un registro `CNAME` con nombre `tvesday` y destino `rsc1975.github.io`. En Cloudflare, **solo
+DNS**, con la nube en gris: si no, GitHub no puede sacar ni renovar el certificado.
 
 La política de privacidad no está aquí, sino en https://dvlpr.tech/tvesday/privacy/, que es la que enlaza la app. Sale de
 `web/tvesday/privacy/` del repo de la app, y se copia al de `rsc1975.github.io`.
