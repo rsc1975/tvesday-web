@@ -1,0 +1,11 @@
+{
+  "name": "tvesday-web",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node servir.mjs",
+    "build": "node construir.mjs",
+    "test": "node --test 'pruebas/*.test.mjs'"
+  }
+}
